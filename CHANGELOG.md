@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.25.1](https://github.com/shigechika/gwsadm-mcp/compare/v0.25.0...v0.25.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* sync the smoke-test engine ([#120](https://github.com/shigechika/gwsadm-mcp/issues/120)) ([309bd80](https://github.com/shigechika/gwsadm-mcp/commit/309bd80125233e44e6e567e0db4765fefe248b3d))
+
 ## [0.25.0](https://github.com/shigechika/gwsadm-mcp/compare/v0.24.0...v0.25.0) (2026-11-14)
 
 
